@@ -1,0 +1,2 @@
+In this project we try to make self-sustaining crops by working with hydroponics, arduino plates, soil moisture sensor modules and mini water pumps.
+It is also intended that people have control over their production from their mobile devices.
